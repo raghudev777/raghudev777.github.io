@@ -1,0 +1,5 @@
+place hobby photos here:
+  h1.jpg  — yoga
+  h2.jpg  — badminton
+  h3.jpg  — table tennis
+  h4.jpg  — gardening / craft work
